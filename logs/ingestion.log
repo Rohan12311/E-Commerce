@@ -1,0 +1,22 @@
+2025-09-13 18:42:57,652 - INFO - Ingesting olist_customers_dataset.csv
+2025-09-13 18:42:59,921 - INFO - Ingesting olist_geolocation_dataset.csv
+2025-09-13 18:43:07,864 - INFO - Ingesting olist_orders_dataset.csv
+2025-09-13 18:43:09,101 - INFO - Ingesting olist_order_items_dataset.csv
+2025-09-13 18:43:10,264 - INFO - Ingesting olist_order_payments_dataset.csv
+2025-09-13 18:43:11,258 - INFO - Ingesting olist_order_reviews_dataset.csv
+2025-09-13 18:43:12,683 - INFO - Ingesting olist_products_dataset.csv
+2025-09-13 18:43:13,041 - INFO - Ingesting olist_sellers_dataset.csv
+2025-09-13 18:43:13,092 - INFO - Ingesting product_category_name_translation.csv
+2025-09-13 18:43:13,108 - INFO - -------Ingetion complete-------
+2025-09-13 18:43:13,108 - INFO - Total Time Taken: 0.2621169209480286 minutes
+2025-09-13 20:44:46,719 - INFO - Ingesting olist_customers_dataset.csv
+2025-09-13 20:44:48,413 - INFO - Ingesting olist_geolocation_dataset.csv
+2025-09-13 20:44:54,469 - INFO - Ingesting olist_orders_dataset.csv
+2025-09-13 20:44:56,131 - INFO - Ingesting olist_order_items_dataset.csv
+2025-09-13 20:44:57,652 - INFO - Ingesting olist_order_payments_dataset.csv
+2025-09-13 20:44:58,703 - INFO - Ingesting olist_order_reviews_dataset.csv
+2025-09-13 20:45:00,379 - INFO - Ingesting olist_products_dataset.csv
+2025-09-13 20:45:00,699 - INFO - Ingesting olist_sellers_dataset.csv
+2025-09-13 20:45:00,742 - INFO - Ingesting product_category_name_translation.csv
+2025-09-13 20:45:00,758 - INFO - -------Ingetion complete-------
+2025-09-13 20:45:00,758 - INFO - Total Time Taken: 0.23647318681081136 minutes
